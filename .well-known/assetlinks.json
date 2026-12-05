@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.torinspec_afk.twa",
+        "sha256_cert_fingerprints": ["60:24:2A:F3:14:84:BA:FE:05:5A:A6:15:23:5C:06:88:62:2A:7B:E3:89:1E:CE:07:46:91:15:FA:84:62:06:BD"]
+      }
+    }]
